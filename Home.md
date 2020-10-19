@@ -1,5 +1,4 @@
-# Welcome to the stacja-meteo wiki!
+Welcome to the stacja-meteo wiki!
 
-## Quick start guide
-
-1. Todo
+Please find the model below:
+![model_img](doc/stacja_meteo_model.png)
