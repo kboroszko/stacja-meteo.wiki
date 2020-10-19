@@ -47,3 +47,6 @@ like so:
 }
 ```
 
+## PORTAL
+
+The portal is used to view the collected data.
